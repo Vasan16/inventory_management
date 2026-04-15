@@ -1,0 +1,1 @@
+I handle the auto-release feature by checking the createAT time with the current time when a new reservation request is made.
